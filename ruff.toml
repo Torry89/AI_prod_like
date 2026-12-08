@@ -1,0 +1,7 @@
+target-version = "py314"
+line-length = 100
+exclude = [".venv", "__pycache__", ".pytest_cache"]
+
+[lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]
