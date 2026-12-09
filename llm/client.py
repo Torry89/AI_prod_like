@@ -5,7 +5,6 @@ import logging
 from dataclasses import dataclass
 
 from gigachat import GigaChat
-from gigachat.models import ChatCompletionRequest, ChatMessage
 from gigachat.exceptions import (
     AuthenticationError,
     BadRequestError,
@@ -17,6 +16,7 @@ from gigachat.exceptions import (
     ServerError,
     UnprocessableEntityError,
 )
+from gigachat.models import ChatCompletionRequest, ChatMessage
 
 from config.settings import settings
 from llm.prompts import build_summarize_messages
