@@ -10,7 +10,8 @@ class Settings(BaseSettings):
     gigachat_model: str = "GigaChat"
     gigachat_timeout: float = 30.0
     gigachat_max_retries: int = 2
-
+    gigachat_ca_bundle_file: str = ""
+    
     # App
     app_env: str = "dev"
     log_level: str = "INFO"
