@@ -1,4 +1,3 @@
-# llm/prompts.py
 """Формирование промптов для различных задач."""
 
 SYSTEM_PROMPT_SUMMARIZE = (

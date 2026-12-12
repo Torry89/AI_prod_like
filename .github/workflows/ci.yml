@@ -30,4 +30,4 @@ jobs:
       - name: Run tests
         run: pytest -v
         env:
-          GIGACHAT_CREDENTIALS: "dummy"   # ключ не нужен: LLM замокан в тестах
+          GIGACHAT_CREDENTIALS: "dummy"
