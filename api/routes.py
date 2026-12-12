@@ -1,5 +1,3 @@
-"""HTTP-эндпоинты сервиса."""
-
 import logging
 
 from fastapi import APIRouter, HTTPException
@@ -10,7 +8,7 @@ from services.summarizer import SummarizerService
 logger = logging.getLogger(__name__)
 router = APIRouter()
 
-# Создаем экземпляр сервиса один раз при старте
+# Создаем экземпляр сервиса
 summarizer_service = SummarizerService()
 
 

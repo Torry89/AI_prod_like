@@ -92,7 +92,6 @@ class LLMClient:
         except Exception as e:
             logger.exception("Unexpected error during GigaChat call: %s", e)
 
-        # Любая из ошибок выше приводит к fallback-ответу
         fallback_text = (
             "Извините, сервис суммаризации временно недоступен. "
             "Пожалуйста, попробуйте позже."
